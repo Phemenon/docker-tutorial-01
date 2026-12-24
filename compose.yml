@@ -7,9 +7,14 @@ services:
     image: 1lok1/todo-269
     ports:
       - ${PORT1:-3000}:3000
+    volumes:
+      - todo_db:/etc/todos
 
   app2:
     container_name: todo-app-2
     image: 1lok1/todo-269
     ports:
       - ${PORT2:-3001}:3000
+
+volumes:
+  todo_db:
