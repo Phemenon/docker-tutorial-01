@@ -1,0 +1,15 @@
+# docker-compose.yml
+name: todo-project
+services:
+  app1:
+    container_name: todo-app-1
+    restart: unless-stopped
+    image: 1lok1/todo-269
+    ports:
+      - ${PORT1:-3000}:3000
+
+  app2:
+    container_name: todo-app-2
+    image: 1lok1/todo-269
+    ports:
+      - ${PORT2:-3001}:3000
